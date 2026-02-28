@@ -1,2 +1,2 @@
-# barbearia-brazilian-barber-amadora
-Site criado pelo Teixugo Escavador
+# Barbearia Brazilian Barber AMADORA
+Site: https://OWNER.github.io/REPO
